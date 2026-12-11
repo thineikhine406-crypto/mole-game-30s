@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 · Whac-A-Mole",
+  "description": "닉네임 입력만으로 즐기는 10초 타임어택 파스텔 미니멀 두더지 잡기 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
